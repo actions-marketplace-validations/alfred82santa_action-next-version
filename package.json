@@ -85,13 +85,13 @@
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@actions/github": "^9.1.1",
-    "@eslint/config-array": "^0.23.5",
+    "@eslint/config-array": "^0.23.7",
     "@eslint/eslintrc": "^3.3.7",
     "@eslint/js": "^10.0.1",
     "@eslint/object-schema": "^3.0.5",
     "@renovatebot/pep440": "^4.2.4",
     "globals": "^17.12.0",
-    "semver": "^7.8.5"
+    "semver": "^7.8.6"
   },
   "devDependencies": {
     "@jest/globals": "^30.5.2",
